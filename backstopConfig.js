@@ -13,6 +13,7 @@ const basic = {
 const config = {
   ...backstop,
   fileNameTemplate: '{scenarioLabel}',
+
   viewports: [
     {
       name: 'tablet_h',
